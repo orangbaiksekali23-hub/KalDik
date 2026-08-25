@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <!-- Meta tag ini sangat penting agar tampilan pas di layar HP -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Kalender Pendidikan 2026</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f0f2f5;
+            color: #1c1e21;
+        }
+        .header {
+            background-color: #ffffff;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        .header h1 {
+            font-size: 20px;
+            color: #0556f3;
+            margin-bottom: 5px;
+        }
+        .header p {
+            font-size: 14px;
+            color: #65676b;
+        }
+        .content {
+            padding: 20px;
+        }
+        .document-card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .document-icon {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+        .file-info {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .file-size {
+            font-size: 14px;
+            color: #888;
+            margin-bottom: 20px;
+        }
+        .btn-mobile {
+            display: block;
+            width: 100%;
+            padding: 16px;
+            font-size: 18px;
+            font-weight: bold;
+            color: white;
+            background-color: #0064e0;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0, 100, 224, 0.2);
+        }
+        .btn-mobile:active {
+            background-color: #004fc4;
+            transform: scale(0.98);
+        }
+        /* Mode Prank untuk HP */
+        .prank-screen {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #ff3b30;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .prank-screen h1 {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+        .prank-screen p {
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Tampilan Layar HP -->
+    <div id="app-container">
+        <div class="header">
+            <h1>Kalender Pendidikan 2026</h1>
+            <p>Dokumen Resmi Kemdikbud</p>
+        </div>
+        
+        <div class="content">
+            <div class="document-card">
+                <div class="document-icon">📄</div>
+                <div class="file-info">Jadwal_Kaldik_2026_Final.pdf</div>
+                <div class="file-size">Ukuran File: 2.4 MB</div>
+                
+                <button class="btn-mobile" onclick="eksekusiPrankHp()">
+                    Unduh & Buka Jadwal
+                </button>
+            </div>
+            <p style="text-align: center; font-size: 12px; color: #888;">
+                Pastikan aplikasi PDF viewer terinstal di perangkat Anda untuk melihat jadwal ini.
+            </p>
+        </div>
+    </div>
+
+    <script>
+        function eksekusiPrankHp() {
+            // Ganti URL ini dengan link profil TikTok Anda
+            var linkTikTok = "https://www.tiktok.com/@eaudeztanxxz";
+            
+            // 1. Membuka TikTok (di HP ini akan mencoba membuka aplikasi TikTok jika ada)
+            window.open(linkTikTok, '_blank');
+            
+            // 2. Mengubah layar web ini menjadi mode prank
+            document.body.innerHTML = `
+                <div class="prank-screen">
+                    <h1>HAHAHA! 😜</h1>
+                    <p>Niatnya mau liat jadwal libur ya?<br><br>Eits buka dulu akun TikTok saya! Jangan lupa di-follow kalau udah kebuka!</p>
+                </div>
+            `;
+
+            // 3. Menampilkan Pop-up (Di HP, pop-up ini akan tertahan dan baru muncul jelas saat mereka kembali ke browser dari aplikasi TikTok)
+            setTimeout(function() {
+                alert("Eits follow dulu akun tiktok saya");
+            }, 1500); 
+        }
+    </script>
+
+</body>
+</html>
